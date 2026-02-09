@@ -1,0 +1,5 @@
+{
+    "control_treatments": ["GFP"],
+    "alts": ["ADRB2-1", "ADRB2-2", "ADRB2-3", "ADRB2-4", "ADRB2-5"],
+    "paired": false
+}

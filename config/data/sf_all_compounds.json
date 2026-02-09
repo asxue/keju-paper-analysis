@@ -1,0 +1,5 @@
+{
+    "control_treatments": ["SF"],
+    "alts": ["ZnS04", "DFX", "LiCl2", "AICAR", "Dex", "CdCl2"],
+    "paired": false
+}

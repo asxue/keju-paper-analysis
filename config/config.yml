@@ -1,0 +1,12 @@
+mpranalyze_simulations:
+  set1:
+    nbatch: 3
+    nbc: 20 
+n_rep: 10 # half controls
+cutoff: .05
+group_sizes: [1]
+simulation_groupsizes: [1]
+n_sims: 10
+n_batch_sims: 6
+n_bc_sims: 10
+joslin_group_sizes: [1, 10]

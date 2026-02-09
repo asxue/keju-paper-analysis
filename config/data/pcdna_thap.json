@@ -1,0 +1,5 @@
+{
+    "control_treatments": ["pcDNA"],
+    "alts": ["Thap"],
+    "paired": false
+}

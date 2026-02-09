@@ -1,0 +1,5 @@
+{
+    "control_treatments": ["Neuro2A-SF"],
+    "alts": ["Neuro2A-FBS"],
+    "paired": false
+}

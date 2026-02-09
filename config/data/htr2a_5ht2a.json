@@ -1,0 +1,5 @@
+{
+    "control_treatments": ["HTR2A"],
+    "alts": ["5HT2A"],
+    "paired": false
+}

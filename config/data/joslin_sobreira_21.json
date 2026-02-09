@@ -1,0 +1,5 @@
+{
+    "control_treatments": ["ref"],
+    "alts": ["alt"],
+    "paired": false
+}

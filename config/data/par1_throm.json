@@ -1,0 +1,5 @@
+{
+    "control_treatments": ["PAR1"],
+    "alts": ["Throm"],
+    "paired": false
+}

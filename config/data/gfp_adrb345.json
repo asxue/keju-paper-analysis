@@ -1,0 +1,5 @@
+{
+    "control_treatments": ["ADRB2-3"],
+    "alts": ["ADRB2-4", "ADRB2-5"],
+    "paired": false
+}
