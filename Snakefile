@@ -216,37 +216,32 @@ cutoffs = [10, 25, 40, 60, 80, 100]
 
 rule all:
     input:
-        # expand('workflow/out/fit/{data}/{label_status}_{test}.csv', 
-        #         data=data_names,
-        #         label_status=['labeled', 'unlabeled'],
-        #         test=['lrt', 'disp', 'alpha']
-        #     ),
-        # single_fits,
-        # half_ctrl_fits, 
-        # simulation_fits, 
-        # expand('workflow/out/half_ctrls/{data}/fits/sim_{i}_{label_status}_{test}.csv',
-        #         data=data_names,
-        #         i=range(config['n_rep']),
-        #         label_status=['labeled', 'unlabeled'],
-        #         test=['lrt', 'disp', 'alpha']
-        #     ),
-        # expand('workflow/out/simulations/fits/{data}/mpranalyze/sim_{i}_labeled_{test}.csv',
-        #        data=data_names,
-        #        i=range(config['n_sims']),
-        #        test=['lrt', 'disp', 'alpha']
-        #        )
-        # mean_enhancer_fits,
-        # expand('workflow/out/joslin_sobreira_21/fit/m{groupsize}_{data}.csv',
-        #         groupsize=config['joslin_group_sizes'],
-        #         data=['adipocyte', 'preadipocyte']),
-        # expand('workflow/out/joslin_sobreira_21/fit/{data}/mpranalyze.rds',
-        #         data=['adipocyte', 'preadipocyte'])
-        # expand('workflow/out/barcode_experiment/fit/{data}/sim_{sim}/m{group_size}/{model}_barcode_{cutoff}.csv',
-        #         data=['par1_throm'],
-        #         sim=range(config['n_rep']),
-        #         group_size=[1, 10, 25, 50],
-        #         model=['batch_dispersion'],
-        #         cutoff=cutoffs)
+        expand('workflow/out/fit/{data}/{label_status}_{test}.csv', 
+                data=data_names,
+                label_status=['labeled', 'unlabeled'],
+                test=['lrt', 'disp', 'alpha']
+            ),
+        single_fits,
+        half_ctrl_fits, 
+        simulation_fits, 
+        expand('workflow/out/half_ctrls/{data}/fits/sim_{i}_{label_status}_{test}.csv',
+                data=data_names,
+                i=range(config['n_rep']),
+                label_status=['labeled', 'unlabeled'],
+                test=['lrt', 'disp', 'alpha']
+            ),
+        expand('workflow/out/simulations/fits/{data}/mpranalyze/sim_{i}_labeled_{test}.csv',
+               data=data_names,
+               i=range(config['n_sims']),
+               test=['lrt', 'disp', 'alpha']
+               )
+        mean_enhancer_fits,
+        expand('workflow/out/barcode_experiment/fit/{data}/sim_{sim}/m{group_size}/{model}_barcode_{cutoff}.csv',
+                data=['par1_throm'],
+                sim=range(config['n_rep']),
+                group_size=[1, 10, 25, 50],
+                model=['batch_dispersion'],
+                cutoff=cutoffs)
         expand('workflow/out/fit/{data}/bcalm.csv', 
                 data=data_names,
             ),
