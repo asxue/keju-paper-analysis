@@ -234,14 +234,14 @@ rule all:
                data=data_names,
                i=range(config['n_sims']),
                test=['lrt', 'disp', 'alpha']
-               )
+               ),
         mean_enhancer_fits,
         expand('workflow/out/barcode_experiment/fit/{data}/sim_{sim}/m{group_size}/{model}_barcode_{cutoff}.csv',
                 data=['par1_throm'],
                 sim=range(config['n_rep']),
                 group_size=[1, 10, 25, 50],
                 model=['batch_dispersion'],
-                cutoff=cutoffs)
+                cutoff=cutoffs),
         expand('workflow/out/fit/{data}/bcalm.csv', 
                 data=data_names,
             ),
